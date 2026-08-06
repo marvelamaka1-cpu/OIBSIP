@@ -34,7 +34,17 @@ python main.py
 
 ## 📷 Screenshots
 
-(Add screenshots here)
+### Main Window
+
+![Main Window](screenshots/home.png)
+
+### BMI Calculation
+
+![BMI Result](screenshots/bmi_result.png)
+
+### Invalid Input Validation
+
+![Error Message](screenshots/error.png)
 
 ## 👨‍💻 Author
 
