@@ -40,7 +40,7 @@ python main.py
 
 ### BMI Calculation
 
-![BMI Result](screenshots/bmi_result.png)
+![BMI Result](screenshots/result.png)
 
 ### Invalid Input Validation
 
